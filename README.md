@@ -30,7 +30,7 @@ Crea el entorno `.venv`, instala las dependencias y genera el lanzador `sheetgen
 
 ## Uso
 
-Interfaz gráfica: doble clic en `sheetgen.bat`, o:
+Interfaz gráfica: doble clic en `sheetgen.bat` (se crea al ejecutar `py setup.py`),, o:
 
 ```powershell
 .\.venv\Scripts\python.exe sheetgen.py
