@@ -2,6 +2,8 @@
 
 Convierte videos de piano/guitarra con partitura en pantalla en un PDF.
 
+![Sample](./image.png)
+
 ## Instalación
 
 ### 1. Python (si no lo tienes)
