@@ -1,0 +1,9 @@
+# Entorno virtual
+.venv/
+
+# Resultados (videos descargados, recortes y PDFs)
+output/
+
+# Python
+__pycache__/
+*.pyc
