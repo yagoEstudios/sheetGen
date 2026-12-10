@@ -2,7 +2,7 @@
 
 Convierte videos de piano/guitarra con partitura en pantalla en un PDF.
 
-![Sample](./image.png)
+![Sample](./sample.png)
 
 ## Instalación
 
